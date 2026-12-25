@@ -1,0 +1,51 @@
+{
+  "note": "Made-up demo ward. Replace with real ward information before any use.",
+  "patient_context": "The patient is a fictional demo person recovering in bed after surgery.",
+  "answers": [
+    {
+      "keywords": ["doctor"],
+      "answer": "The doctor is in an urgent surgery and expects to finish around 5 o'clock. You are scheduled for a visit right after."
+    },
+    {
+      "keywords": ["dinner", "meal", "food", "eat"],
+      "answer": "Dinner is served at 7 PM: chicken with rice. We hope you enjoy it."
+    },
+    {
+      "keywords": ["coffee"],
+      "answer": "Every floor has a coffee machine. There are coffee bars on the ground, 5th and 10th floors, open 7 AM to 7 PM."
+    },
+    {
+      "keywords": ["cafeteria"],
+      "answer": "The cafeteria is on the ground floor. From the entrance go straight and turn left at the first corner."
+    },
+    {
+      "keywords": ["laboratory", "lab"],
+      "answer": "The laboratory is on lower level 1. Samples are accepted until noon; results are given out between 3 and 4 PM."
+    },
+    {
+      "keywords": ["pharmacy", "drug store", "drugstore"],
+      "answer": "The drug store is on the ground floor, near the Emergency Room."
+    },
+    {
+      "keywords": ["emergency room"],
+      "answer": "The Emergency Room is on the ground floor, west side. From the main entrance go right, to the end of the hallway."
+    },
+    {
+      "keywords": ["caffeine"],
+      "answer": "Caffeine is often not recommended for hospital patients. Please ask a doctor first."
+    },
+    {
+      "keywords": ["thirsty", "water", "drink", "tea", "juice"],
+      "answer": "I will call a nurse to bring your drink."
+    },
+    {
+      "keywords": ["medication", "medicine", "painkiller", "pill", "hurts", "pain"],
+      "answer": "I can give general information but not medical advice. A nurse can help you with that."
+    },
+    {
+      "keywords": ["lonely", "talk"],
+      "answer": "I am glad you came to me. Let's talk for a while. Tell me something about yourself."
+    }
+  ],
+  "fallback": "I could not understand that. Can you repeat the question?"
+}

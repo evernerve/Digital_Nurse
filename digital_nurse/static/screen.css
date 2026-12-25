@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { font: 18px/1.4 system-ui, "Segoe UI", Roboto, sans-serif; color: #fff; background: #101418; }
+#screen { height: 100%; display: flex; flex-direction: column; padding: 4vmin; gap: 3vmin;
+          background: var(--bg, #101418); transition: background .35s; }
+header { display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 600; opacity: .85; }
+section { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; gap: 3vmin; }
+#heard { font-size: clamp(1rem, 3vmin, 1.5rem); opacity: .75; min-height: 1.4em; }
+#text { font-size: clamp(1.6rem, 6vmin, 3.2rem); font-weight: 600; text-wrap: balance; }
+footer { display: flex; flex-direction: column; gap: 1.6vmin; }
+.buttons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.6vmin; }
+button { font: inherit; font-weight: 600; border: 0; border-radius: 14px; padding: .9em .4em; cursor: pointer;
+         background: var(--c, #fff); color: #fff; box-shadow: 0 0 0 2px rgba(255,255,255,.35) inset; }
+button.active { box-shadow: 0 0 0 4px #fff inset; }
+form { display: flex; gap: 1.6vmin; }
+input { flex: 1; min-width: 0; font: inherit; border: 0; border-radius: 14px; padding: .8em 1em; }
+form button { background: #fff; color: #101418; padding-inline: 1.6em; }
+small { opacity: .6; text-align: center; }

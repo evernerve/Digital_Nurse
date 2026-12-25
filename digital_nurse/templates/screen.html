@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Nurse</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='screen.css') }}">
+</head>
+<body>
+  <main id="screen">
+    <header>
+      <span id="label">Digital Nurse</span>
+      <span id="status"></span>
+    </header>
+    <section>
+      <p id="heard"></p>
+      <p id="text">Hello! :)</p>
+    </section>
+    {% if simulate %}
+    <footer>
+      <div class="buttons">
+        {% for need in needs %}
+        <button type="button" data-need="{{ need.key }}" style="--c: {{ need.color }}">{{ need.label }}</button>
+        {% endfor %}
+      </div>
+      <form id="ask">
+        <input id="question" autocomplete="off" placeholder="Type what the patient says">
+        <button>Ask</button>
+      </form>
+      <small id="mode">Simulation: these buttons and this text box stand in for the hardware.</small>
+    </footer>
+    {% endif %}
+  </main>
+  <script src="{{ url_for('static', filename='screen.js') }}"></script>
+</body>
+</html>
