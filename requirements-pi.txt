@@ -1,0 +1,7 @@
+# Extra packages for the real device (microphone, speaker, buttons).
+# PyAudio needs the system package portaudio19-dev.
+-r requirements.txt
+gpiozero>=2.0
+PyAudio>=0.2.14
+google-cloud-speech>=2.26
+google-cloud-texttospeech>=2.16
